@@ -228,10 +228,23 @@ footer a{color:var(--emerald);cursor:pointer}
   .checkrow .btn{flex:1}
   .support a.slink{width:100%;text-align:center}
 }
+
+.vbar{display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;
+  color:var(--sub);font-family:"IBM Plex Mono",monospace;font-size:10.5px;letter-spacing:.1em;
+  text-transform:uppercase;padding:9px 0;border-bottom:1px solid var(--line)}
+.vbar img{height:14px;width:auto}
+.vbar b{color:var(--ink);font-weight:600;letter-spacing:.04em}
+@media(hover:hover){.vbar:hover b{text-decoration:underline;text-underline-offset:2px}}
 </style>
 </head>
 <body>
 <div class="wrap">
+
+  <a class="vbar" href="https://valim.ai/bookkeeper-partnership?utm_source=ledgerly&utm_medium=referral&utm_campaign=topbar" target="_blank" rel="noopener">
+    <span>Supported by</span>
+    <img src="https://valim.ai/logo.svg" alt="Valim" width="14" height="14" loading="lazy">
+    <b>Valim</b>
+  </a>
 
   <div class="mast">
     <div class="logo">
